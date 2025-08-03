@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Railway Travel Time Map - Hyderabad</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="./src/styles/main.css">
+</head>
+<body>
+    <div id="app">
+        <header class="header">
+            <div class="header-content">
+                <h1>🚂 Railway Travel Time Map</h1>
+                <p>Discover how far you can travel by train from Hyderabad</p>
+            </div>
+        </header>
+
+        <div class="controls">
+            <div class="control-group">
+                <label for="departure-station">Departure Station:</label>
+                <select id="departure-station">
+                    <option value="">Select departure station...</option>
+                </select>
+            </div>
+
+            <div class="control-group">
+                <label for="max-hours">Show zones up to: <span id="hours-value">6</span> hours</label>
+                <div class="slider-container">
+                    <input type="range" id="max-hours" min="1" max="12" value="6" class="hour-slider">
+                    <div class="slider-labels">
+                        <span>1h</span>
+                        <span>2h</span>
+                        <span>3h</span>
+                        <span>4h</span>
+                        <span>5h</span>
+                        <span>6h</span>
+                        <span>7h</span>
+                        <span>8h</span>
+                        <span>9h</span>
+                        <span>10h</span>
+                        <span>11h</span>
+                        <span>12h</span>
+                    </div>
+                </div>
+            </div>
+
+            <button id="calculate-btn" class="calculate-btn">Show Travel Zones</button>
+        </div>
+
+        <div class="map-container">
+            <div id="map"></div>
+            <div class="legend">
+                <h3>Travel Time Zones</h3>
+                <div class="legend-items" id="legend-items">
+                    <!-- Legend items will be populated by JavaScript -->
+                </div>
+            </div>
+        </div>
+
+        <div class="loading" id="loading" style="display: none;">
+            <div class="spinner"></div>
+            <p>Calculating travel times...</p>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://unpkg.com/@turf/turf@6.5.0/turf.min.js"></script>
+    <script src="./src/js/main.js"></script>
+</body>
+</html>

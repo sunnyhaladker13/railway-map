@@ -1,0 +1,23 @@
+{
+  "name": "railway-travel-map",
+  "version": "1.0.0",
+  "description": "Interactive map showing train travel times from Hyderabad in hourly increments",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "serve": "python3 -m http.server 8000"
+  },
+  "keywords": ["railway", "travel", "map", "visualization", "india"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "vite": "^5.0.0"
+  },
+  "dependencies": {
+    "leaflet": "^1.9.4",
+    "turf": "^3.0.14",
+    "@turf/turf": "^6.5.0"
+  }
+}

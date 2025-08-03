@@ -1,0 +1,63 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build outputs
+dist/
+build/
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+
+# Large data files (exceeding GitHub limits)
+# These files are too large for GitHub (>50MB)
+archive\ \(1\)/schedules.json
+hotosm_ind_railways_lines_shp/hotosm_ind_railways_lines_shp.dbf
+hotosm_ind_railways_lines_geojson/hotosm_ind_railways_lines_geojson.geojson
+
+# Python virtual environment
+.venv/
+*.pyc
+__pycache__/
+Thumbs.db
+
+# Logs
+logs
+*.log
+
+# Runtime data
+pids
+*.pid
+*.seed
+
+# Coverage directory used by tools like istanbul
+coverage/
+
+# Python virtual environment
+.venv/
+venv/
+ENV/
+
+# Temporary files
+*.tmp
+*.temp
