@@ -29,11 +29,8 @@ build/
 .Trashes
 ehthumbs.db
 
-# Large data files (exceeding GitHub limits)
-# These files are too large for GitHub (>50MB)
-archive\ \(1\)/schedules.json
-hotosm_ind_railways_lines_shp/hotosm_ind_railways_lines_shp.dbf
-hotosm_ind_railways_lines_geojson/hotosm_ind_railways_lines_geojson.geojson
+# Large data files are now handled by Git LFS
+# See .gitattributes for LFS configuration
 
 # Python virtual environment
 .venv/
